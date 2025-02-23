@@ -27,3 +27,23 @@
 
 10.git commit -m:
 ![Screenshot 2025-02-23 130619](https://github.com/user-attachments/assets/bd479c0c-64cc-4be4-8b52-0c4ea76795ee)
+
+11.in github, go to code in repository and copy "push an existing repository from the command line" first line:
+![Screenshot 2025-02-23 150700](https://github.com/user-attachments/assets/7949f940-1518-415c-afb6-2fa8a5059f11)
+
+12.run it in system command prompt:
+![Screenshot 2025-02-23 144324](https://github.com/user-attachments/assets/9e48b489-a3cb-487a-8e69-0895c8a9a982)
+
+13.git branch:
+![Screenshot 2025-02-23 144333](https://github.com/user-attachments/assets/b1b94212-81a1-44e2-b744-3d96d7f82d15)
+
+14.git branch -m main:
+![Screenshot 2025-02-23 144348](https://github.com/user-attachments/assets/3756c492-0d2a-4726-b148-2f44e039ecc7)
+
+15.again git branch:
+![Screenshot 2025-02-23 144401](https://github.com/user-attachments/assets/d0d26bd2-d26c-4c84-b8a7-1874addf9065)
+
+16.git push -u origin main:
+![Screenshot 2025-02-23 144417](https://github.com/user-attachments/assets/c63238fa-5d78-404c-9c3c-ea8bcb680203)
+
+17.
