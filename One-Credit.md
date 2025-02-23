@@ -46,4 +46,9 @@
 16.git push -u origin main:
 ![Screenshot 2025-02-23 144417](https://github.com/user-attachments/assets/c63238fa-5d78-404c-9c3c-ea8bcb680203)
 
-17.
+17.file created in code:
+![Screenshot 2025-02-23 150304](https://github.com/user-attachments/assets/980f7e32-08bf-4161-af77-d3aee28851e2)
+
+18.code executed:
+![Screenshot 2025-02-23 150229](https://github.com/user-attachments/assets/2e516488-443d-486f-83d0-d4d464836426)
+
