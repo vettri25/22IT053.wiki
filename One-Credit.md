@@ -13,14 +13,17 @@
 5.Create a text doc and enter the name, register no, dept:
 ![Screenshot 2025-02-23 140611](https://github.com/user-attachments/assets/ae48d367-bb17-46b0-b2d2-f90ea8555793)
 
-6. add text file:
+6. git init:
 ![Screenshot 2025-02-23 125034](https://github.com/user-attachments/assets/6697169b-4a3b-451c-8946-caf31d3d69d6)
 
-7.git config --global user.name:
+7. git add:
+![Screenshot 2025-02-23 130534](https://github.com/user-attachments/assets/d5bb2086-2829-4e2f-b3bc-e42519724646)
+
+8.git config --global user.name:
 ![Screenshot 2025-02-23 130534](https://github.com/user-attachments/assets/906a01b3-c7ad-41ba-882c-bb71e0293535)
 
-8.git config --global user.email:
+9.git config --global user.email:
 ![Screenshot 2025-02-23 130608](https://github.com/user-attachments/assets/be40d9cf-6ca5-43b7-8250-7963918015ae)
 
-9.git commit -m:
+10.git commit -m:
 ![Screenshot 2025-02-23 130619](https://github.com/user-attachments/assets/bd479c0c-64cc-4be4-8b52-0c4ea76795ee)
