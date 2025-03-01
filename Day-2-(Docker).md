@@ -46,6 +46,15 @@
 16. In System Prompt, type docker ps and run it to check the container:
 ![Screenshot 2025-03-01 121513](https://github.com/user-attachments/assets/46f852da-1d6f-4e6a-9651-4920de8dfa11)
 
+17. In System Prompt, type docker run -d -p 5300:80 docker/getting-started and run it to get other dept details:
+![Screenshot 2025-03-01 124301](https://github.com/user-attachments/assets/cfe0044b-0a94-4ce1-ada0-90c4dadaa59f)
+
+18. open browser, type localhost:5300 in search bar to get the other dept details:
+![Screenshot 2025-03-01 123824](https://github.com/user-attachments/assets/a13dd16d-0cdb-4bd9-ac3e-3be5c851aeba)
+
+
+
+
 
 
 
