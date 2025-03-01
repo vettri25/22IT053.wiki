@@ -61,7 +61,7 @@
 21. create a python file that consists route:
 ![Screenshot 2025-03-01 150620](https://github.com/user-attachments/assets/7e70d1a0-3aeb-4dc6-9844-3ff29914d6b0)
 
-22. Running on PORT 5000:
+22. In System Prompt, type python hello_world.py and Running on PORT 5000:
 ![Screenshot 2025-03-01 150535](https://github.com/user-attachments/assets/a2332a53-beda-4da3-8120-64e5add2e37a)
 
 
