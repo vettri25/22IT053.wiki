@@ -52,6 +52,14 @@
 18. open browser, type localhost:5300 in search bar to get the other dept details:
 ![Screenshot 2025-03-01 123824](https://github.com/user-attachments/assets/a13dd16d-0cdb-4bd9-ac3e-3be5c851aeba)
 
+19. In System Prompt, type docker login and run it for login the docker:
+![Screenshot 2025-03-01 140121](https://github.com/user-attachments/assets/12399c02-a447-488f-ae15-6dd9d846f8c0)
+
+20. In System Prompt, type docker login and run it for logout the docker:
+![Screenshot 2025-03-01 140241](https://github.com/user-attachments/assets/a8249a46-bb41-49ce-b24b-ca1f940cf846)
+
+
+
 
 
 
