@@ -31,5 +31,21 @@
 11. In System Prompt, type docker rm <Cont_id> in docker desktop and run it to delete the container:
 ![Screenshot 2025-03-01 115307](https://github.com/user-attachments/assets/fa4a81f3-a8a8-49d7-bfc0-f7d775d1c15c)
 
+12. In System Prompt, type docker pull docker/getting-started and run it to download new image:
+![Screenshot 2025-03-01 120739](https://github.com/user-attachments/assets/c52e066e-edfc-43f5-9335-3e0a094609d5)
+
+13. In System Prompt, type docker image ls and run it to check the container:
+![Screenshot 2025-03-01 120748](https://github.com/user-attachments/assets/82f1af47-35b9-4e96-a8d6-d01ffbe20ed9)
+
+14. In System Prompt, type docker run docker/getting-started and run it:
+![Screenshot 2025-03-01 121017](https://github.com/user-attachments/assets/8d0ed16b-7733-4ad6-8696-aa2e839a5ad2)
+
+15. In System Prompt, type docker run -d docker/getting-started and run it:
+![Screenshot 2025-03-01 121453](https://github.com/user-attachments/assets/05bba677-a2dd-4ce2-bf41-f5e6585b4568)
+
+16. In System Prompt, type docker ps and run it to check the container:
+![Screenshot 2025-03-01 121513](https://github.com/user-attachments/assets/46f852da-1d6f-4e6a-9651-4920de8dfa11)
+
+
 
 
