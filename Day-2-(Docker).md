@@ -3,3 +3,12 @@
 
 2. In System Prompt, type docker version and run it:
 ![Screenshot 2025-03-01 102257](https://github.com/user-attachments/assets/c33d1328-f79d-4ea0-a139-1e6f3e839f8c)
+
+3. In System Prompt, type docker image and run it:
+![Screenshot 2025-03-01 103515](https://github.com/user-attachments/assets/eef52ac0-2c87-4e1c-b7c2-640238c31272)
+
+4. In System Prompt, type docker pull nginx and run it to create a image:
+![Screenshot 2025-03-01 105141](https://github.com/user-attachments/assets/7f1cd12d-75a2-4743-b9d5-295427ffe3f0)
+
+5. In System Prompt, type docker image again and run it:
+![Screenshot 2025-03-01 105421](https://github.com/user-attachments/assets/b853c818-3815-4839-b7c9-8538b5014023)
