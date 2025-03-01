@@ -19,3 +19,6 @@
 7. In System Prompt, type docker rmi(remove image) nginx and run it to delete the image:
 ![Screenshot 2025-03-01 112411](https://github.com/user-attachments/assets/50ac486c-ff02-4024-af73-0b6f54dedae5)
 
+8. In System Prompt, type docker run hello-world and run it to print the image:
+![Screenshot 2025-03-01 113337](https://github.com/user-attachments/assets/99e09c44-9f5b-4039-9fd5-208400f90b94)
+
