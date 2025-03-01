@@ -22,3 +22,10 @@
 8. In System Prompt, type docker run hello-world and run it to print the image:
 ![Screenshot 2025-03-01 113337](https://github.com/user-attachments/assets/99e09c44-9f5b-4039-9fd5-208400f90b94)
 
+9. In System Prompt, type docker container ls and run it to check the container:
+![Screenshot 2025-03-01 114806](https://github.com/user-attachments/assets/4ba45590-7398-4e1b-b826-94a7ac428e6f)
+
+10. In System Prompt, type docker ps -a and run it to show all details about container:
+![Screenshot 2025-03-01 114438](https://github.com/user-attachments/assets/f63f0782-6926-482d-b0cb-573b0f8658c4)
+
+
