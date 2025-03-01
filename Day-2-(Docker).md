@@ -28,4 +28,8 @@
 10. In System Prompt, type docker ps -a and run it to show all details about container:
 ![Screenshot 2025-03-01 114438](https://github.com/user-attachments/assets/f63f0782-6926-482d-b0cb-573b0f8658c4)
 
+11. In System Prompt, type docker rm <Cont_id> in docker desktop and run it to delete the container:
+![Screenshot 2025-03-01 115307](https://github.com/user-attachments/assets/fa4a81f3-a8a8-49d7-bfc0-f7d775d1c15c)
+
+
 
