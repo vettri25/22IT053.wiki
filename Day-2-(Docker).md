@@ -58,6 +58,14 @@
 20. In System Prompt, type docker login and run it for logout the docker:
 ![Screenshot 2025-03-01 140241](https://github.com/user-attachments/assets/a8249a46-bb41-49ce-b24b-ca1f940cf846)
 
+21. create a python file that consists route:
+![Screenshot 2025-03-01 150620](https://github.com/user-attachments/assets/7e70d1a0-3aeb-4dc6-9844-3ff29914d6b0)
+
+22. Running on PORT 5000:
+![Screenshot 2025-03-01 150535](https://github.com/user-attachments/assets/a2332a53-beda-4da3-8120-64e5add2e37a)
+
+
+
 
 
 
