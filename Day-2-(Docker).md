@@ -15,3 +15,7 @@
 
 6. In System Prompt, type docker pull hello-world and run it:
 ![Screenshot 2025-03-01 111714](https://github.com/user-attachments/assets/29a9602a-ec1e-4cb8-a9f7-7962c0027a00)
+
+7. In System Prompt, type docker rmi(remove image) and run it to delete the image:
+![Screenshot 2025-03-01 112411](https://github.com/user-attachments/assets/50ac486c-ff02-4024-af73-0b6f54dedae5)
+
